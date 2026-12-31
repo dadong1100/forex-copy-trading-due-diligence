@@ -1,6 +1,4 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
-
 site:
   title: Forex Copy Trading Due Diligence
   structure:
@@ -10,4 +8,4 @@ site:
       path: handbook
       default: true
       content:
-        directory: .
+        directory: ./
