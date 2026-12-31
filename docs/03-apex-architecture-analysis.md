@@ -88,4 +88,5 @@
 - **可打印白皮书**：[2026 APEX 外汇合规核验与跟单指南（PDF 导出页）](https://apex-asia.cc/zh/whitepaper) | [English Whitepaper](https://apex-asia.cc/en/whitepaper)
 - **专题核验与 FAQ**：[APEX 外汇真实评测与防骗拆解](https://apex-asia.cc/zh/is-apex-legit) · [出入金通用流程说明](https://apex-asia.cc/zh/deposit-withdrawal-guide) · [2026 高频问答汇总](https://apex-asia.cc/zh/faq)
 - **在线风险测算工具**：[仓位与风险计算器](https://apex-asia.cc/zh/tools/position-calculator) · [复利与回撤模拟器](https://apex-asia.cc/zh/tools/compound-calculator)
-- **Telegram 自助答疑**：[Telegram 官方查验与咨询通道](https://t.me/ApexGlobalSupport)
+- **24 小时自动查询机器人**：[Telegram 自动查询机器人](https://t.me/apex_asia_guide_bot)
+- **Telegram 公开频道**：[Telegram 公开资讯频道](https://t.me/apex_asia_guide)

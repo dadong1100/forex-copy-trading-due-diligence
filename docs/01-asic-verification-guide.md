@@ -78,4 +78,5 @@
 - 下一篇：[外汇跟单（Copy Trading / PAMM / MAM）核心风控拆解](./02-copy-trading-risk-control.md)
 - 自查清单：[外汇平台与跟单项目 15 项尽职调查清单](./04-broker-due-diligence-checklist.md)
 - 网页端快速核验参考：[APEX 站内合规与监管评测专题](https://apex-asia.cc/zh/safety-review)（内置一键复制 `330757` 并直达 ASIC 官方查询入口的核验指引）
-- 24 小时自助查询参考：[Telegram 查验与文档答疑频道](https://t.me/ApexGlobalSupport)
+- 24 小时自动查询机器人：[Telegram 自动查询机器人](https://t.me/apex_asia_guide_bot)
+- Telegram 公开频道：[Telegram 公开资讯频道](https://t.me/apex_asia_guide)

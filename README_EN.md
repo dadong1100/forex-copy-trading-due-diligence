@@ -82,8 +82,9 @@ Prefer browser-based visual tools without running local scripts? Explore the fol
 - **Compliance Guides & Printable Documentation**:
   - [2026 Compliance Verification & Copy Trading Whitepaper (Printable PDF)](https://apex-asia.cc/en/whitepaper)
   - [ASIC Regulation & Custody Audit](https://apex-asia.cc/en/safety-review) · [Objective Legitimacy Due Diligence](https://apex-asia.cc/en/is-apex-legit) · [2026 Complete FAQ](https://apex-asia.cc/en/faq)
-- **24/7 Inquiry & Community Desk**:
-  - [Telegram Support & Lookup Channel](https://t.me/ApexGlobalSupport) (For regulatory lookup assistance and official documentation links; never transfer funds to private accounts or share credentials).
+- **24/7 Lookup Bot & Public Channel**:
+  - **24/7 Automated Lookup Bot**: [Telegram Lookup Bot](https://t.me/apex_asia_guide_bot) (Self-service regulatory lookup guides, calculator links, and documentation references).
+  - **Public Telegram Channel**: [Telegram Public Channel](https://t.me/apex_asia_guide) (Public compliance notes and launch updates; never transfer funds to private accounts or share credentials).
 
 ---
 

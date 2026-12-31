@@ -85,8 +85,9 @@ node tools/position_risk_calculator.js
 - **合规核验与专题文档**：
   - [2026 外汇合规核验与跟单指南（可导出 PDF 白皮书）](https://apex-asia.cc/zh/whitepaper)
   - [ASIC 监管与资金隔离评测专题](https://apex-asia.cc/zh/safety-review) · [平台真伪核验与防骗拆解](https://apex-asia.cc/zh/is-apex-legit) · [2026 常见疑问汇总](https://apex-asia.cc/zh/faq)
-- **实时自助查询与社区答疑**：
-  - [Telegram 24 小时自助查询与答疑入口](https://t.me/ApexGlobalSupport)（用于核对监管查询步骤、文档资料及上线公告说明，切勿向任何私人账号转账或透露密码）。
+- **实时自助查询与社区公告**：
+  - **24 小时自动查询机器人**：[Telegram 自动查询机器人](https://t.me/apex_asia_guide_bot)（自助核对监管查询步骤、风控工具与文档入口）。
+  - **Telegram 公开频道**：[Telegram 公开资讯频道](https://t.me/apex_asia_guide)（同步公开合规核验资料与上线进度公告；切勿向任何私人账号转账或透露密码）。
 
 ---
 
