@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+
+site:
+  title: Forex Copy Trading Due Diligence
+  structure:
+    - type: space
+      key: space-handbook
+      title: Due Diligence Handbook
+      path: handbook
+      default: true
+      content:
+        directory: .
